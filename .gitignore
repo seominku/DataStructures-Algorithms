@@ -68,7 +68,6 @@ vcpkg_installed/
 Testing/
 .cache/
 
-Answer/
 mapreduce/
 testdata/
 CMakeLists.txt
